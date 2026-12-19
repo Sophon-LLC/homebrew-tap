@@ -1,0 +1,19 @@
+name: Validate Homebrew Casks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Ruby syntax on all Casks
+        run: |
+          for f in Casks/*.rb; do
+            ruby -c "$f"
+          done
+      - name: Run brew style linter
+        run: brew style Casks/cue.rb Casks/cue-office.rb
