@@ -23,4 +23,5 @@ brew install --cask sophon-llc/tap/cue-office
 ## Verification & Security
 
 - Cue macOS builds are signed with Sophon LLC Developer ID (`PMHQ4T3U42`), notarized by Apple, and stapled: `https://heycue.io/security`
+- Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Company](https://sophoninc.com/)
 - Support: `feedback@sophoninc.com`
