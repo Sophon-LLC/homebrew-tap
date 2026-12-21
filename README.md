@@ -14,7 +14,7 @@ brew install --cask sophon-llc/tap/cue
 
 ## Install Cue Office (`cueoffice.ai`)
 
-Desktop Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), Photo, and PDF workspace. Free to download (opening and viewing supported documents is free; editing, saving, exporting, AI features, and advanced PDF tools such as merging, conversion, compression, and OCR are marked Premium or plan-dependent under `https://cueoffice.ai/terms`).
+Desktop Docs (`.docx`), Sheets (`.xlsx`), Slides (`.pptx`), Photo, and PDF workspace. Free to download (opening and viewing supported documents is free; editing, saving, exporting, AI features, and advanced PDF tools such as merging, conversion, compression, and OCR are marked Premium or plan-dependent under `https://cueoffice.ai/terms`; pricing: `https://cueoffice.ai/en/pricing` · privacy: `https://cueoffice.ai/privacy`).
 
 ```bash
 brew install --cask sophon-llc/tap/cue-office
@@ -23,5 +23,5 @@ brew install --cask sophon-llc/tap/cue-office
 ## Verification & Security
 
 - Cue macOS builds are signed with Sophon LLC Developer ID (`PMHQ4T3U42`), notarized by Apple, and stapled: `https://heycue.io/security`
-- Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Company](https://sophoninc.com/)
+- Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [X](https://x.com/heycue_io) · [Company](https://sophoninc.com/)
 - Support: `feedback@sophoninc.com`
