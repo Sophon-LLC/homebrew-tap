@@ -6,7 +6,7 @@ Official Homebrew Casks for macOS desktop software published by **Sophon LLC** (
 
 ## Install Cue (`heycue.io`)
 
-Desktop voice dictation in supported desktop apps, consent-first bot-free meeting notes, and a reviewable desktop AI agent for macOS 13+ (Apple Silicon & Intel). Free to start; plan details at `https://heycue.io/pricing`.
+Desktop voice dictation in supported desktop apps, consent-first bot-free meeting notes (explicit participant notice and consent required), and a reviewable desktop AI agent for macOS 13+ (Apple Silicon & Intel). Free to start; plan details at `https://heycue.io/pricing`.
 
 ```bash
 brew install --cask sophon-llc/tap/cue
