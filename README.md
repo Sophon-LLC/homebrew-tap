@@ -25,3 +25,10 @@ brew install --cask sophon-llc/tap/cue-office
 - Cue macOS builds are signed with Sophon LLC Developer ID (`PMHQ4T3U42`), notarized by Apple, and stapled: `https://heycue.io/security`
 - Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [YouTube](https://www.youtube.com/@PDFAILab) · [X](https://x.com/heycue_io) · [Company](https://sophoninc.com/)
 - Support: `feedback@sophoninc.com`
+
+## Open Benchmarks, Live Tools & Documentation
+
+- **Open Engineering Portal:** [sophon-llc.github.io](https://sophon-llc.github.io/) ([Sophon LLC](https://sophoninc.com/))
+- **Zero-Upload PDF Redaction Checker:** [Interactive Web Tool](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) · [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/)
+- **16 Voice-Agent Benchmarks Explorer:** [Interactive Explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) · [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265)
+- **Mobile Companion:** [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) (1M+ installs on Google Play)
