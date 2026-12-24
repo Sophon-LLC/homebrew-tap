@@ -24,12 +24,14 @@ brew install --cask sophon-llc/tap/cue-office
 
 - Cue macOS builds are signed with Sophon LLC Developer ID (`PMHQ4T3U42`), notarized by Apple, and stapled: `https://heycue.io/security`
 - Official profiles: [GitHub](https://github.com/Sophon-LLC) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [YouTube](https://www.youtube.com/@PDFAILab) · [X](https://x.com/heycue_io) · [Company](https://sophoninc.com/)
+- Verified B2B directories (Cue Office): [G2](https://www.g2.com/products/cue-office/reviews) · [Capterra](https://www.capterra.com/p/10285602/Cue-Office/) · [GetApp](https://www.getapp.com/all-software/a/cue-office/) · [Software Advice](https://www.softwareadvice.com/product/792924-Cue-Office/)
+- Verified B2B directories (Cue by Sophon): [G2](https://www.g2.com/products/sophon-llc-cue/reviews) · [Capterra](https://www.capterra.com/p/10285873/Cue/) · [GetApp](https://www.getapp.com/all-software/a/cue-7/) · [Software Advice](https://www.softwareadvice.com/product/793193-Cue/)
 - Support: `feedback@sophoninc.com`
 
 ## Open Benchmarks, Live Tools & Documentation
 
 - **Open Engineering Portal:** [sophon-llc.github.io](https://sophon-llc.github.io/) ([Sophon LLC](https://sophoninc.com/))
 - **Zero-Upload PDF Redaction Checker:** [Interactive Web Tool (15 locales)](https://cueoffice.ai/tools/pdf-redaction-checker) · [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/)
-- **16 Voice-Agent Benchmarks Explorer:** [Interactive Explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) · [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265)
+- **16 Voice-Agent Benchmarks Explorer:** [Interactive Explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) · [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25570051)
 - **Sophon MCP Server & SARIF CLI (MIT):** [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) · [Read the Docs](https://sophon-mcp.readthedocs.io/en/latest/) · [Glama Official](https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp) (offline PDF redaction auditing via stdio, Streamable HTTP, Python stdlib CLI & stateless Cloudflare Workers Remote MCP)
 - **Mobile Companion:** [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) (1M+ installs on Google Play)
