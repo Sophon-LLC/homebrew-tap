@@ -31,4 +31,5 @@ brew install --cask sophon-llc/tap/cue-office
 - **Open Engineering Portal:** [sophon-llc.github.io](https://sophon-llc.github.io/) ([Sophon LLC](https://sophoninc.com/))
 - **Zero-Upload PDF Redaction Checker:** [Interactive Web Tool](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) · [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/)
 - **16 Voice-Agent Benchmarks Explorer:** [Interactive Explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) · [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265)
+- **Sophon MCP Server & SARIF CLI (MIT):** [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) · [Read the Docs](https://sophon-mcp.readthedocs.io/en/latest/) · [Glama Official](https://glama.ai/mcp/servers/Sophon-LLC/sophon-mcp) (offline PDF redaction auditing via stdio, Streamable HTTP, Python stdlib CLI & stateless Cloudflare Workers Remote MCP)
 - **Mobile Companion:** [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) (1M+ installs on Google Play)
