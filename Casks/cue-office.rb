@@ -26,4 +26,14 @@ cask "cue-office" do
   installer manual: "Cue Office Installer.app"
 
   uninstall delete: "/Applications/Cue Office.app"
+
+  caveats <<~EOS
+    Run "Cue Office Installer.app" (from the staged caskroom directory) to finish
+    installing Cue Office into /Applications/Cue Office.app.
+
+    To enable the bundled `cueoffice` CLI on your PATH after installation, run:
+      "/Applications/Cue Office.app/Contents/Resources/cli/cueoffice" install-cli
+
+    Agent & CLI docs: https://cueoffice.ai/docs/cli
+  EOS
 end
