@@ -1,18 +1,24 @@
 cask "cue-office" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.1,151"
-  sha256 arm:   "4f55352f5f5444de2371ffa757b1163b4ab81ae075b81c8fb13f6ca6394745a3",
-         intel: "42f7fe7432b7060cb1dea58d004adbe58fbc7be54374cc5098c857255abaed28"
+  version "0.7.1,172"
+  sha256 arm:   "d7794a2470d5033673bb6e620f1676765f2efd1fd43e365ddcd20c8a9621c95d",
+         intel: "c965b84da2762de742ad5966819a62d60624c274739ffcc89dacd2152243ba0e"
 
-  url "https://download.cueoffice.ai/download/production/stable/mac/#{arch}/bootstrap/#{version.csv.first}/#{version.csv.second}"
+  on_arm do
+    url "https://download.cueoffice.ai/f/6bd65088-903d-4b7d-a1e1-40f39cc5075b/Cue-Office-0.7.1-stable.1-build.172-arm64.dmg"
+  end
+  on_intel do
+    url "https://download.cueoffice.ai/f/449711d1-5e48-4c7c-b4a9-25de43a5fd5e/Cue-Office-0.7.1-stable.1-build.172-x64.dmg"
+  end
+
   name "Cue Office"
-  desc "Desktop Docs, Sheets, Slides, and PDF office suite"
+  desc "Local-first desktop Docs, Sheets, Slides, and PDF office suite"
   homepage "https://cueoffice.ai/"
 
   livecheck do
-    url "https://download.cueoffice.ai/mac/arm64/bootstrap"
-    regex(/(\d+(?:\.\d+)+)-build-(\d+)-bootstrap_arm64\.dmg/i)
+    url "https://download.cueoffice.ai/mac/arm64"
+    regex(/Cue-Office-(\d+(?:\.\d+)+)(?:-stable\.\d+)?-build\.(\d+)-arm64\.dmg/i)
     strategy :header_match do |headers, regex|
       match = headers["location"]&.match(regex)
       next if match.blank?
@@ -21,16 +27,19 @@ cask "cue-office" do
     end
   end
 
-  depends_on macos: :ventura
+  auto_updates true
+  depends_on macos: ">= :ventura"
 
-  installer manual: "Cue Office Installer.app"
+  app "Cue Office.app"
 
-  uninstall delete: "/Applications/Cue Office.app"
+  zap trash: [
+    "~/Library/Application Support/Cue Office",
+    "~/Library/Caches/ai.cueoffice",
+    "~/Library/Preferences/ai.cueoffice.plist",
+    "~/Library/Saved Application State/ai.cueoffice.savedState",
+  ]
 
   caveats <<~EOS
-    Run "Cue Office Installer.app" (from the staged caskroom directory) to finish
-    installing Cue Office into /Applications/Cue Office.app.
-
     To enable the bundled `cueoffice` CLI on your PATH after installation, run:
       "/Applications/Cue Office.app/Contents/Resources/cli/cueoffice" install-cli
 
