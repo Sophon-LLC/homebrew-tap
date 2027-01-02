@@ -14,10 +14,18 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Check Ruby syntax on all Casks
+      - name: Check Ruby syntax and brand hygiene
         run: |
           for f in Casks/*.rb; do
             ruby -c "$f"
           done
+          python3 - <<'PY'
+          import glob, pathlib, re
+          BANNED_RE = re.compile(r"\b(manus|ripplecue|44pixels|apiskb)\b", re.I)
+          for path in ["README.md"] + sorted(glob.glob("Casks/*.rb")):
+              raw = pathlib.Path(path).read_text(encoding="utf-8")
+              assert not BANNED_RE.search(raw), f"{path}: contains disallowed third-party brand reference"
+              print(f"OK hygiene: {path}")
+          PY
       - name: Run brew style linter
         run: brew style Casks/cue.rb Casks/cue-office.rb
